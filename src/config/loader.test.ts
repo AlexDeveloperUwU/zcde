@@ -548,7 +548,7 @@ models:
     expect(cfg.models).toContain("glm-4.6");
   });
 
-  it("identity: appVersion is code-pinned (3.16.3), sourceTitle/refererOrigin overridable", () => {
+  it("identity: appVersion is code-pinned (4.2.0), sourceTitle/refererOrigin overridable", () => {
     const path = writeYaml(`
 identity:
   appVersion: "9.9.9"
@@ -556,7 +556,7 @@ identity:
   refererOrigin: "https://example.com"
 `);
     const cfg = loadConfig(path);
-    expect(cfg.identity.appVersion).toBe("4.0.0");
+    expect(cfg.identity.appVersion).toBe("4.2.0");
     expect(cfg.identity.sourceTitle).toBe("electron");
     expect(cfg.identity.refererOrigin).toBe("https://example.com");
   });

@@ -216,7 +216,7 @@ export interface HighspeedConfig {
   enabled: boolean;
   /** Base origin of the highspeed gateway. Default `"https://zcode.z.ai"`. */
   origin: string;
-  /** Eligible model prefixes that trigger draws / accept cards. Default `["glm-5.3", "glm-5.3-flash"]` (rev 47 card list). */
+  /** Eligible model prefixes that trigger draws / accept cards. Default `["glm-5.3", "glm-5.3-flash"]` (rev 53 card list). */
   models: string[];
 }
 

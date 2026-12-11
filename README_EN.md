@@ -239,9 +239,9 @@ The table below is for reference only:
 
 | Model | Context | Max Output |
 |------|--------|----------|
-| `glm-5.4` (vision) | 1M | 128K |
-| `glm-5.3`  | 1M | 128K |
-| `glm-5.3-flash` (vision) | 1M | 128K |
+| `glm-5.4` (vision) | 500K | 128K |
+| `glm-5.3`  | 500K | 128K |
+| `glm-5.3-flash` (vision) | 500K | 128K |
 
 ## ❓ FAQ
 
