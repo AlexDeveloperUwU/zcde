@@ -29,7 +29,7 @@ provider: zai
 `;
 
 describe("plan-aware default advertised models", () => {
-  it("uses the coding-plan list (rev 47) when models is omitted", () => {
+  it("uses the coding-plan list (rev 53) when models is omitted", () => {
     const config = load(`${BASE}plan: coding-plan\n`);
     expect(config.models).toEqual(["glm-5.4", "glm-5.3", "glm-5.3-flash"]);
   });

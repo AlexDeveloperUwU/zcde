@@ -1,6 +1,6 @@
 # src/provider/ — 服务商与模型目录
 
-> 维护基线：2026-10-23，HEAD 8f421a3（e025baa+5，4.8.2；广告面/默认值改动已随 1ae8cf8 提交）。溯源证据见 `_reverse/NOTEPAD.md`。
+> 维护基线：2026-12-11，ZCode 4.2.0 / provider rev 53。溯源证据见 `_reverse/NOTEPAD.md`。
 
 ## FILES
 | 文件 | 角色 |
@@ -11,7 +11,7 @@
 | types.ts | `ProviderId` / `ProviderDef` / `ModelDef` |
 
 ## 契约（改错即全线回归）
-- **MODELS ≠ 广告面**：`MODELS` 供 translator 钳制 maxOutputTokens / reasoning 判定（未广告模型仍照常转发、仍需 spec）；`/v1/models`（含 `client_version=pi` 富目录）与 webui 只出 `ADVERTISED_MODEL_IDS`（rev 47 = glm-5.4 + glm-5.3 + glm-5.3-flash）。裁 MODELS 前先看 translator/openai-to-anthropic.ts 的 find/some 消费。
+- **MODELS ≠ 广告面**：`MODELS` 供 translator 钳制 maxOutputTokens / reasoning 判定（未广告模型仍照常转发、仍需 spec）；`/v1/models`（含 `client_version=pi` 富目录）与 webui 只出 `ADVERTISED_MODEL_IDS`（rev 53 = glm-5.4 + glm-5.3 + glm-5.3-flash）。裁 MODELS 前先看 translator/openai-to-anthropic.ts 的 find/some 消费。
 - **vision 是显式字段**（`ModelDef.vision`），不是 id 含 "v" 启发式——glm-5.3-flash 无 v 但多模态；routes-openai 的 `input_modalities` 与 webui `isVisionModel(/v|flash/)` 都依赖该标志，改一处要三处对齐。
 - effort 必须配对 budget_tokens；`"none"`→`"low"`（不可关）；预算按模型 maxOutputTokens 钳制。
 - 目录序：当前代默认对领先，其余新→旧——纯呈现层排序，消费方全按 id 查找，序不参与行为。

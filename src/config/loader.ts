@@ -43,7 +43,7 @@ const ENV = {
  * (see _reverse/MANIFEST.md). Not configurable: the identity.appVersion YAML
  * key and the ZCODE_APP_VERSION env override were removed on 2026-10-27.
  */
-export const DEFAULT_APP_VERSION = "4.0.0";
+export const DEFAULT_APP_VERSION = "4.2.0";
 
 const DEFAULTS = {
   PORT: 8080,
@@ -98,7 +98,7 @@ const DEFAULTS = {
   CLIENT_SIGNING_ENABLED: true,
   HIGHSPEED_ENABLED: true,
   HIGHSPEED_ORIGIN: "https://zcode.z.ai",
-  // rev 47 (`resources/config/provider/zcode-builtin.json`): the
+  // rev 53 (`resources/config/provider/zcode-builtin.json`): the
   // account:{zai,bigmodel}-highspeed-card providers list exactly these two.
   // Drawing for other families only burns 400s / missed draws.
   HIGHSPEED_MODELS: ["glm-5.3", "glm-5.3-flash"],

@@ -254,7 +254,7 @@ clientSigning:
 highspeed:
   enabled: true
   origin: "https://zcode.z.ai"
-  # rev 47 card list: only these two families are draw-eligible.
+  # rev 53 card list: only these two families are draw-eligible.
   models: ["glm-5.3", "glm-5.3-flash"]
 
 # Upstream resilience (optional). Retries happen before any response bytes
